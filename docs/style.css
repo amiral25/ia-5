@@ -632,9 +632,8 @@ td:first-child{font-weight:600}
   .table-wrap{overflow:visible!important;border:0!important;border-radius:0}
   tr,.faq details,.formula{break-inside:avoid}
   h2,h3{break-after:avoid}
-  /* Les questions fréquentes sont repliées à l'écran : sur papier, une réponse
-     invisible est une réponse perdue. */
-  .faq details>*{display:block!important}
+  /* Les questions fréquentes sont repliées à l'écran. Le script les ouvre le
+     temps de l'impression : aucune règle CSS ne déplie un <details> partout. */
   .faq summary::after{content:""}
 
   /* Le relevé de durées. Seul le bouton « Imprimer / PDF » pose cette classe,

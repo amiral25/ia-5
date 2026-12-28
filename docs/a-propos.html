@@ -90,134 +90,78 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         </div>
       </details>
     </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Basculer le thème sombre">
+      <svg class="ico-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+      </svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.7 6.7 0 0 0 10.5 10.5Z"></path>
+      </svg>
+    </button>
   </div>
 </header>
 
 <main class="wrap">
   <article class="content" style="margin-top:32px">
-    <h1 style="font-size:1.8rem;margin-bottom:18px">Mentions légales et politique de confidentialité</h1>
-
-    <!-- ═══════════════════════════════════════════════════════════════════════
-         ⚠️  DEUX VERSIONS AU CHOIX — GARDEZ-EN UNE, SUPPRIMEZ L'AUTRE.
-
-         La loi française (LCEN, art. 6-III) distingue deux cas :
-
-         • VERSION A — ÉDITEUR NON PROFESSIONNEL (site SANS publicité, sans
-           revenus). Vous avez droit à l'anonymat vis-à-vis du public : seul
-           l'hébergeur doit être indiqué. NI votre nom NI votre adresse ne
-           sont à publier. Votre identité doit simplement être connue de
-           l'hébergeur (elle l'est : c'est votre compte GitHub / Netlify).
-
-         • VERSION B — ÉDITEUR PROFESSIONNEL (dès que le site rapporte de
-           l'argent de façon régulière, publicité comprise). Nom, adresse,
-           e-mail, téléphone et SIRET deviennent obligatoires.
-           Pour ne pas exposer votre domicile : société de domiciliation
-           (15-30 €/mois), espace de coworking, ou adresse d'un proche
-           avec son accord.
-
-         👉 Commencez avec la VERSION A. Basculez sur la VERSION B le jour
-            où vous activez AdSense.
-         ═══════════════════════════════════════════════════════════════════════ -->
-
-    <!-- ▼▼▼ VERSION A — PARTICULIER, SITE SANS PUBLICITÉ ▼▼▼ -->
-    <h2>Éditeur du site</h2>
+    <h1 style="font-size:1.8rem;margin-bottom:18px">À propos et méthode</h1>
     <p>
-      Ce site personnel est édité à titre non professionnel par un particulier, conformément à
-      l'article 6-III-2 de la loi n°&nbsp;2004-575 du 21&nbsp;juin 2004 pour la confiance dans l'économie
-      numérique, qui permet à un éditeur non professionnel de ne pas divulguer son identité au public.
-      L'identité de l'éditeur est connue de l'hébergeur mentionné ci-dessous.
-    </p>
-    <p>
-      Directeur de la publication&nbsp;: l'éditeur du site.<br>
-      Pour toute demande&nbsp;: <strong>contact.calculatrice@gmail.com</strong>
-    </p>
-    <!-- ▲▲▲ FIN DE LA VERSION A ▲▲▲ -->
-
-    <!-- ▼▼▼ VERSION B — ACTIVITÉ PROFESSIONNELLE (site monétisé) ▼▼▼
-    <h2>Éditeur du site</h2>
-    <p>
-      Ce site est édité par <strong>[VOTRE PRÉNOM ET NOM]</strong>,<br>
-      [statut : entrepreneur individuel / micro-entreprise / société],<br>
-      [adresse postale complète — domiciliation possible],<br>
-      téléphone&nbsp;: [0X XX XX XX XX]<br>
-      contact&nbsp;: <strong>contact.calculatrice@gmail.com</strong><br>
-      SIRET&nbsp;: [XXX XXX XXX XXXXX]<br>
-      Directeur de la publication&nbsp;: [VOTRE PRÉNOM ET NOM]
-    </p>
-    ▲▲▲ FIN DE LA VERSION B ▲▲▲ -->
-
-    <h2>Hébergement</h2>
-    <p>
-      Le site est hébergé par <strong>GitHub,&nbsp;Inc.</strong>, 88 Colin P. Kelly Jr. Street,
-      San Francisco, CA 94107, États-Unis (service GitHub&nbsp;Pages),
-      téléphone&nbsp;: +1&nbsp;877&nbsp;448&nbsp;4820.
-    </p>
-    <!-- Si vous changez d'hébergeur, remplacez le paragraphe ci-dessus :
-         • Netlify   : Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.
-         • OVHcloud  : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.
-         Vérifiez l'adresse à jour de l'hébergeur avant publication. -->
-
-    <h2>Propriété intellectuelle</h2>
-    <p>
-      L'ensemble des contenus de ce site (textes, code, interface) est protégé par le droit d'auteur.
-      Toute reproduction intégrale sans autorisation est interdite. Les résultats de calcul générés par l'outil
-      sont bien entendu librement utilisables.
+      Calculatrice de Durée est un site personnel, édité à titre non professionnel par un
+      particulier. Ce n'est ni un cabinet juridique, ni un logiciel de paie. Cette page explique d'où
+      viennent les résultats affichés, et comment signaler une erreur.
     </p>
 
-    <h2>Données personnelles</h2>
+    <h2 id="calcul">Comment les dates sont calculées</h2>
     <p>
-      Le site ne demande aucune inscription et ne collecte aucune donnée nominative. <strong>Tous les calculs
-      sont effectués localement dans votre navigateur</strong>&nbsp;: les heures et dates que vous saisissez ne sont
-      jamais transmises à un serveur.
-    </p>
-    <p>
-      Quelques préférences sont enregistrées dans le <em>stockage local</em> de votre navigateur
-      (<code>localStorage</code>), uniquement sur votre appareil. Elles ne sont jamais transmises&nbsp;:
+      Les dates de jours fériés ne sont pas recopiées d'un calendrier&nbsp;: elles sont recalculées
+      pour chaque année, ce qui permet au calculateur de fonctionner aussi pour les années qui ne
+      figurent dans aucun tableau.
     </p>
     <ul class="uses">
-      <li><code>cd-hist</code>&nbsp;— l'historique de vos <strong>50 derniers calculs</strong>&nbsp;;</li>
-      <li><code>cd-theme</code>&nbsp;— votre choix de thème, clair ou sombre&nbsp;;</li>
-      <li><code>cd-pays</code>&nbsp;— le pays retenu pour les jours fériés&nbsp;;</li>
-      <li><code>cd-ms</code>&nbsp;— l'affichage ou non des millisecondes.</li>
+      <li><strong>Les fêtes fixes</strong> (1<sup>er</sup> janvier, 1<sup>er</sup> mai, Noël…) sont
+      définies par leur jour et leur mois, avec l'année à partir de laquelle elles existent&nbsp;: la
+      Journée de l'Europe, par exemple, n'est fériée au Luxembourg que depuis 2019.</li>
+      <li><strong>Les fêtes mobiles</strong> découlent de Pâques, obtenue par l'algorithme de
+      Meeus, Jones et Butcher&nbsp;: le Vendredi saint tombe deux jours avant, l'Ascension
+      39&nbsp;jours après, le lundi de Pentecôte 50&nbsp;jours après.</li>
+      <li><strong>Les fêtes définies par un rang</strong> — l'Action de grâce, deuxième lundi
+      d'octobre, ou la Journée nationale des patriotes, lundi précédant le 25&nbsp;mai — sont
+      retrouvées en comptant les jours de semaine.</li>
+      <li>Tous les calculs se font en <strong>temps universel</strong>, pour qu'un changement
+      d'heure ne décale jamais un résultat d'un jour.</li>
     </ul>
     <p>
-      Vous pouvez tout supprimer à l'instant&nbsp;: le bouton «&nbsp;Vider&nbsp;» de l'historique
-      efface les calculs, et l'effacement des données de navigation retire le reste.
+      Les tableaux publiés sur les pages et le calculateur sont comparés par un test automatique à
+      chaque modification du site.
     </p>
 
-    <h2>Mesure d'audience</h2>
+    <h2 id="sources">D'où viennent les règles de droit</h2>
     <p>
-      Le nombre de visites et de pages vues est mesuré avec <strong>Cloudflare Web Analytics</strong>.
-      Cet outil <strong>ne dépose aucun cookie</strong>, ne crée aucune empreinte numérique et ne suit
-      aucun visiteur individuellement&nbsp;: seules des statistiques agrégées et anonymes sont produites
-      (nombre de pages vues, pays, type d'appareil, site d'origine). Aucun profil publicitaire n'est
-      constitué&nbsp;; c'est pourquoi cette mesure ne nécessite pas de bandeau de consentement.
+      Les pages qui parlent de droit du travail nomment l'article concerné et donnent, en bas de
+      page, les liens pour le lire à la source. <strong>C'est toujours ce texte qui fait foi</strong>,
+      pas le résumé qui en est fait ici&nbsp;: une loi change, et une convention collective peut
+      prévoir autre chose.
     </p>
-    <p>
-      Cloudflare,&nbsp;Inc. est une société établie aux États-Unis&nbsp;: les données techniques de la
-      mesure d'audience y sont traitées. Le transfert s'appuie sur les clauses contractuelles types de
-      la Commission européenne et sur la certification de Cloudflare au
-      <em>Data&nbsp;Privacy&nbsp;Framework</em>. Aucune donnée saisie dans la calculatrice n'est
-      concernée&nbsp;: elle ne quitte jamais votre navigateur.
-    </p>
+    <ul class="uses">
+      <li><strong>France</strong>&nbsp;: <a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/" rel="nofollow noopener" target="_blank">le Code du travail sur Légifrance</a> et <a href="https://www.service-public.gouv.fr/" rel="nofollow noopener" target="_blank">service-public.gouv.fr</a>.</li>
+      <li><strong>Belgique</strong>&nbsp;: <a href="https://emploi.belgique.be/fr" rel="nofollow noopener" target="_blank">SPF Emploi, Travail et Concertation sociale</a>.</li>
+      <li><strong>Suisse</strong>&nbsp;: <a href="https://www.fedlex.admin.ch/" rel="nofollow noopener" target="_blank">Fedlex</a> et <a href="https://l-gav.ch/fr/" rel="nofollow noopener" target="_blank">la CCNT de l'hôtellerie-restauration</a>.</li>
+      <li><strong>Luxembourg</strong>&nbsp;: <a href="https://legilux.public.lu/" rel="nofollow noopener" target="_blank">Legilux</a> et <a href="https://itm.public.lu/fr.html" rel="nofollow noopener" target="_blank">l'Inspection du travail et des mines</a>.</li>
+      <li><strong>Québec</strong>&nbsp;: <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/n-1.1" rel="nofollow noopener" target="_blank">LégisQuébec</a> et <a href="https://www.cnesst.gouv.qc.ca/fr" rel="nofollow noopener" target="_blank">la CNESST</a>.</li>
+    </ul>
 
-    <h2>Cookies et publicité</h2>
-    <p>
-      <strong>Ce site ne dépose aucun cookie et n'affiche aucune publicité à ce jour.</strong> Il n'y a
-      donc ni bandeau de consentement, ni traceur publicitaire, ni profil constitué sur vous.
-    </p>
-    <p>
-      Des emplacements publicitaires sont réservés dans la mise en page, mais ils sont vides&nbsp;: leur
-      seule fonction actuelle est d'éviter que la page ne se décale le jour où des annonces seraient
-      activées. Si de la publicité devait un jour être diffusée, cette page serait mise à jour
-      <strong>avant</strong> la mise en ligne, et un bandeau de consentement conforme serait installé.
-    </p>
+    <h2 id="limites">Ce que le site ne fait pas</h2>
+    <ul class="uses">
+      <li>Il ne remplace ni un décompte officiel d'heures, ni un bulletin de paie, ni un avis
+      juridique&nbsp;: les résultats sont donnés à titre indicatif.</li>
+      <li>Il ne demande aucun compte et ne synchronise rien&nbsp;: ce que vous saisissez reste dans
+      votre navigateur. Le détail est dans les <a href="mentions-legales.html">mentions légales</a>.</li>
+    </ul>
 
-    <h2>Limitation de responsabilité</h2>
+    <h2 id="corriger">Signaler une erreur</h2>
     <p>
-      Les résultats fournis par la calculatrice sont donnés à titre indicatif. Ils ne remplacent pas un décompte
-      officiel d'heures de travail, un bulletin de paie ou un avis juridique. L'éditeur ne peut être tenu
-      responsable d'une décision prise sur la seule base de ces résultats.
+      Une date fausse, un article mal cité, un calcul qui ne tombe pas juste&nbsp;? Écrivez à
+      <strong>contact.calculatrice@gmail.com</strong> en indiquant la page concernée. Les corrections
+      sont consignées dans les <a href="nouveautes.html">nouveautés</a>.
     </p>
 
     <p style="margin-top:28px"><a href="/">← Retour à la calculatrice</a></p>

@@ -27,8 +27,13 @@ jobs:
   publier:
     runs-on: ubuntu-latest
     steps:
+      # Historique complet : par défaut, checkout ne récupère que le dernier
+      # commit, et git attribue alors sa date à toutes les pages. Le sitemap
+      # annoncerait à chaque publication que tout le site vient de changer.
       - name: Récupérer le code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       # Le sitemap était tenu à la main et ses dates avaient dérivé : l'une
       # d'elles précédait même la création de la page qu'elle datait. Il est

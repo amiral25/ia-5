@@ -977,6 +977,19 @@
   // l'en-tête doit être juste dans les deux cas.
   window.addEventListener('beforeprint', majEnteteImpression);
 
+  /* Une réponse repliée à l'écran est une réponse perdue sur papier. On ouvre
+     donc les questions fréquentes le temps d'imprimer, et on ne referme
+     ensuite que celles que le visiteur n'avait pas ouvertes lui-même. */
+  var depliees = [];
+  window.addEventListener('beforeprint', function () {
+    depliees = $$('.faq details').filter(function (d) { return !d.open; });
+    depliees.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function () {
+    depliees.forEach(function (d) { d.open = false; });
+    depliees = [];
+  });
+
   /* Le relevé de durées masque tout le reste de la page — c'est voulu pour
      lui, et c'était un défaut pour tout le monde : un Ctrl+P sur une page de
      jours fériés sortait une feuille sans le moindre tableau de dates. Les
@@ -1095,7 +1108,7 @@
           borne: 'la limite de 13 heures qu\'implique le repos journalier de 11 heures',
           mini: 3 * 3600 },
     ch: { ampl: 14 * 3600,
-          borne: 'l\'espace de 14 heures dans lequel l\'article 10 LTr doit tenir la journée' },
+          borne: 'l\'espace de 14 heures dans lequel l\'article 10 LTr enferme la journée' },
     lu: { ampl: 13 * 3600,
           borne: 'la limite de 13 heures qu\'implique le repos journalier de 11 heures',
           maxJour: 10 * 3600, coupureUnique: true },

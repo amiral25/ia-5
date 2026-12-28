@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Lance les douze suites l'une après l'autre et rend un compte unique.
+/* Lance les treize suites l'une après l'autre et rend un compte unique.
    Sert en local comme en intégration continue. */
 const { spawn, spawnSync } = require('child_process');
 const http = require('http');
@@ -12,7 +12,7 @@ const BASE = `http://127.0.0.1:${PORT}`;
 const SUITES = [
   'test-pages.js', 'test4.js', 'test-export.js', 'test-share.js', 'test-racine.js',
   'test-feries.js', 'test-reponses.js', 'test-datejour.js', 'test-menu.js',
-  'test-histo.js', 'test-semaine.js', 'test-coupee.js',
+  'test-histo.js', 'test-semaine.js', 'test-coupee.js', 'test-contenu.js',
 ];
 
 function attendre(url, essais = 60) {

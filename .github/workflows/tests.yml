@@ -1,6 +1,6 @@
 name: Vérifications
 
-# Les douze suites tournent sur chaque proposition de changement et sur main.
+# Les treize suites tournent sur chaque proposition de changement et sur main.
 # Elles couvrent les calculs, les vingt-deux pages, les données structurées,
 # l'accessibilité, l'impression, et le décalage de mise en page à quatre
 # largeurs. Une page qui contredit le moteur de calcul fait échouer la
@@ -33,6 +33,8 @@ jobs:
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # le sitemap se date sur l'historique complet
 
       - name: Installer Node
         uses: actions/setup-node@v4
@@ -45,7 +47,7 @@ jobs:
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
 
-      - name: Lancer les douze suites
+      - name: Lancer les treize suites
         working-directory: tests
         run: node lancer.js
 

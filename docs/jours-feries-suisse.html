@@ -72,7 +72,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         "name": "Suisse",
         "identifier": "CH"
       },
-      "dateModified": "2026-09-26",
+      "dateModified": "2026-12-28",
       "publisher": { "@id": "https://calculatrice-duree.fr/#editeur" },
       "isPartOf": {
         "@type": "WebSite",
@@ -230,7 +230,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
   <section class="hero">
     <h1>Jours fériés en Suisse&nbsp;: dates 2026, 2027 et 2028</h1>
     <p class="lead">En Suisse, un seul jour férié est fédéral. Tous les autres relèvent des cantons — voici ce qui vaut partout, et ce qui change d'un canton à l'autre.</p>
-    <p class="maj">Mis à jour le <time datetime="2026-09-26">26 septembre 2026</time> · Règles vérifiées le <time datetime="2026-09-26">26 septembre 2026</time> · <a href="a-propos.html#sources">Méthode et sources</a></p>
+    <p class="maj">Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time> · <a href="a-propos.html#sources">Méthode et sources</a></p>
   </section>
 
   <p class="prochain" id="prochain" data-pays="ch">
@@ -313,6 +313,9 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
             <div class="res-cell">
             <b>—</b>
             <span>Jours inclus *</span></div>
+            <div class="res-cell">
+            <b>—</b>
+            <span>Fériés déduits</span></div>
             <div class="res-cell">
             <b>—</b>
             <span>Heures</span></div>
@@ -690,14 +693,14 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
           <caption id="cap-jours-feries-suisse-4">Jours fériés supplémentaires en Suisse romande</caption>
           <thead><tr><th scope="col">Jour</th><th scope="col">Date</th><th scope="col">Cantons concernés</th></tr></thead>
           <tbody>
-            <tr><td>Jeûne genevois</td><td>Jeudi suivant le 1<sup>er</sup> dimanche de septembre<br><strong>10 septembre 2026</strong>, puis 9 septembre 2027</td><td>Genève</td></tr>
+            <tr><td>Jeûne genevois</td><td>Jeudi suivant le 1<sup>er</sup> dimanche de septembre<br><strong>9 septembre 2027</strong>, puis 7 septembre 2028</td><td>Genève</td></tr>
             <tr><td>Restauration de la République</td><td>31 décembre</td><td>Genève</td></tr>
-            <tr><td>Lundi du Jeûne fédéral</td><td>Lundi suivant le 3<sup>e</sup> dimanche de septembre<br><strong>21 septembre 2026</strong>, puis 20 septembre 2027</td><td>Vaud, Neuchâtel</td></tr>
+            <tr><td>Lundi du Jeûne fédéral</td><td>Lundi suivant le 3<sup>e</sup> dimanche de septembre<br><strong>20 septembre 2027</strong>, puis 18 septembre 2028</td><td>Vaud<br><span class="micro">À Neuchâtel, seule l'administration cantonale chôme ce jour.</span></td></tr>
             <tr><td>Instauration de la République</td><td>1<sup>er</sup> mars</td><td>Neuchâtel</td></tr>
             <tr><td>Commémoration du plébiscite</td><td>23 juin</td><td>Jura</td></tr>
-            <tr><td>Saint-Étienne</td><td>26 décembre</td><td>Jura, Fribourg et la plupart des cantons alémaniques<br><span class="micro">Dans le <a href="https://www.vd.ch/formation/jours-feries-et-vacances-scolaires/jours-feries-et-vacances-scolaires-2026" rel="nofollow noopener" target="_blank">canton de Vaud</a>, seule l'administration cantonale chôme ce jour&nbsp;: ce n'est pas un férié légal.</span></td></tr>
-            <tr><td>Berchtoldstag</td><td>2 janvier</td><td>Vaud, Jura, Neuchâtel et une partie des cantons alémaniques</td></tr>
-            <tr><td>Fête-Dieu · Assomption · Toussaint · Immaculée Conception</td><td>Dates catholiques</td><td>Fribourg, Valais, Jura (cantons catholiques)</td></tr>
+            <tr><td>Saint-Étienne</td><td>26 décembre</td><td>Communes réformées du canton de Fribourg et la plupart des cantons alémaniques<br><span class="micro">À Neuchâtel, seulement quand Noël tombe un dimanche. Dans le <a href="https://www.vd.ch/formation/jours-feries-et-vacances-scolaires/jours-feries-et-vacances-scolaires-2026" rel="nofollow noopener" target="_blank">canton de Vaud</a>, seule l'administration cantonale chôme ce jour&nbsp;: ce n'est pas un férié légal.</span></td></tr>
+            <tr><td>Berchtoldstag</td><td>2 janvier</td><td>Vaud, Jura, communes réformées du canton de Fribourg et une partie des cantons alémaniques<br><span class="micro">À Neuchâtel, seulement quand le 1<sup>er</sup> janvier tombe un dimanche.</span></td></tr>
+            <tr><td>Fête-Dieu · Assomption · Toussaint · Immaculée Conception</td><td>Dates catholiques</td><td>Valais, communes catholiques du canton de Fribourg, et Jura sauf l'Immaculée Conception</td></tr>
           </tbody>
         </table>
       </div>
@@ -709,14 +712,14 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
 
       <p class="micro">
         Les deux dates mobiles de septembre reviennent chaque année à un jour différent, ce qui les rend
-        pénibles à retrouver&nbsp;: le <strong>Jeûne genevois tombe le jeudi 10 septembre 2026</strong>
-        (puis le 9 septembre 2027), et le <strong>Lundi du Jeûne fédéral le 21 septembre 2026</strong>
-        (puis le 20 septembre 2027). Le calculateur les recalcule pour n'importe quelle année.
+        pénibles à retrouver&nbsp;: le <strong>Jeûne genevois tombe le jeudi 9 septembre 2027</strong>
+        (puis le 7 septembre 2028), et le <strong>Lundi du Jeûne fédéral le 20 septembre 2027</strong>
+        (puis le 18 septembre 2028). Le calculateur les recalcule pour n'importe quelle année.
       </p>
 
       <h2>Combien de jours fériés par canton romand&nbsp;?</h2>
       <p>
-        L'écart entre le canton le mieux et le moins bien loti dépasse quatre jours par an. Le tableau
+        L'écart entre le canton le mieux et le moins bien loti atteint six jours par an. Le tableau
         ci-dessous donne l'ordre de grandeur pour les cantons romands, socle commun compris&nbsp;:
       </p>
       <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-jours-feries-suisse-5">
@@ -726,10 +729,10 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
           <tbody>
             <tr><td>Genève</td><td>9</td><td>Jeûne genevois et 31 décembre, mais pas de Saint-Étienne</td></tr>
             <tr><td>Vaud</td><td>9</td><td>Berchtoldstag, lundi de Pâques et Lundi du Jeûne fédéral</td></tr>
-            <tr><td>Neuchâtel</td><td>10</td><td>1<sup>er</sup> mars, jour de l'Instauration de la République</td></tr>
-            <tr><td>Valais</td><td>11</td><td>Fêtes catholiques nombreuses, mais pas de Vendredi saint</td></tr>
-            <tr><td>Fribourg</td><td>11</td><td>Fête-Dieu, Assomption, Toussaint, Immaculée Conception</td></tr>
-            <tr><td>Jura</td><td>12</td><td>23 juin, commémoration du plébiscite de 1974</td></tr>
+            <tr><td>Neuchâtel</td><td>7</td><td>1<sup>er</sup> mars et 1<sup>er</sup> mai, mais ni lundi de Pâques ni lundi de Pentecôte</td></tr>
+            <tr><td>Valais</td><td>9</td><td>Saint-Joseph (19 mars) et fêtes catholiques, mais pas de Vendredi saint</td></tr>
+            <tr><td>Fribourg</td><td>9</td><td>Fête-Dieu, Assomption, Toussaint et Immaculée Conception dans les communes catholiques&nbsp;; liste différente dans les communes réformées</td></tr>
+            <tr><td>Jura</td><td>13</td><td>1<sup>er</sup> mai et 23 juin, commémoration du plébiscite de 1974</td></tr>
           </tbody>
         </table>
       </div>
@@ -942,8 +945,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
 
       <h2 id="sources">Sources</h2>
       <p class="micro sources">
-        Les règles citées sur cette page viennent des textes officiels suivants,
-        consultés le 26 septembre 2026&nbsp;: <a href="https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/fr" rel="nofollow noopener" target="_blank">Loi sur le travail (LTr) sur Fedlex</a> · <a href="https://l-gav.ch/fr/" rel="nofollow noopener" target="_blank">CCNT de l’hôtellerie-restauration</a>.
+        Pour lire à la source les règles citées sur cette page&nbsp;: <a href="https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/fr" rel="nofollow noopener" target="_blank">Loi sur le travail (LTr) sur Fedlex</a> · <a href="https://l-gav.ch/fr/" rel="nofollow noopener" target="_blank">CCNT de l’hôtellerie-restauration</a>.
         La <a href="a-propos.html#calcul">méthode de calcul des dates</a> est décrite à part.
       </p>
   </article>

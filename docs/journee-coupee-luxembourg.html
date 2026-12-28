@@ -72,7 +72,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
       "name": "Journée coupée au Luxembourg : calcul des heures",
       "description": "Calculez vos heures de service midi et soir au Luxembourg : travail effectif, amplitude et coupure. Maximum de 10 heures par jour, repos de 11 heures.",
       "inLanguage": "fr-LU",
-      "dateModified": "2026-09-26",
+      "dateModified": "2026-12-28",
       "publisher": { "@id": "https://calculatrice-duree.fr/#editeur" },
       "isPartOf": {
         "@type": "WebSite",
@@ -230,7 +230,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
   <section class="hero">
     <h1>Journée coupée en restauration&nbsp;: calculer ses heures au Luxembourg</h1>
     <p class="lead">Service du midi, coupure, service du soir. Le calculateur donne le temps de travail effectif, l'amplitude et la durée des coupures — les trois chiffres qu'il ne faut pas confondre. Règles applicables au Luxembourg.</p>
-    <p class="maj">Mis à jour le <time datetime="2026-09-26">26 septembre 2026</time> · Règles vérifiées le <time datetime="2026-09-26">26 septembre 2026</time> · <a href="a-propos.html#sources">Méthode et sources</a></p>
+    <p class="maj">Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time> · <a href="a-propos.html#sources">Méthode et sources</a></p>
   </section>
 
   <nav class="jc-pays" aria-label="Journée coupée par pays">
@@ -358,7 +358,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
 
       <h2 id="horaires-types">Les horaires types de la restauration</h2>
       <p>
-        Six configurations courantes, avec les deux plafonds luxembourgeois&nbsp;: treize heures d'amplitude, et surtout <strong>dix heures de travail effectif</strong>, qui se heurte plus souvent qu'on ne croit.
+        Six configurations courantes, avec les deux plafonds luxembourgeois&nbsp;: treize heures d'amplitude, et surtout <strong>dix heures de travail effectif</strong>, un plafond atteint plus souvent qu'on ne le croit.
       </p>
       <div class="table-wrap tw-large" tabindex="0" role="region" aria-labelledby="cap-journee-coupee-luxembourg-1">
         <table>
@@ -375,20 +375,20 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         </table>
       </div>
       <p class="micro">
-        La dernière ligne cumule les deux problèmes luxembourgeois&nbsp;: elle dépasse les dix heures de travail effectif, et <strong>trois services font deux coupures</strong> alors que l'<a href="https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/b/b1.html" rel="nofollow noopener" target="_blank">article&nbsp;L.211-16</a> n'en autorise qu'une.
+        La dernière ligne cumule deux problèmes au Luxembourg&nbsp;: quinze heures d'amplitude, et <strong>trois services, donc deux coupures</strong>, alors que l'<a href="https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/b/b1.html" rel="nofollow noopener" target="_blank">article&nbsp;L.211-16</a> n'en autorise qu'une.
       </p>
 
       <h2 id="dix-heures">Dix heures de travail par jour, pas une de plus</h2>
       <p>
         C'est la règle luxembourgeoise qui compte le plus en journée coupée, parce qu'elle ne porte
-        pas sur l'amplitude mais sur le <strong>travail effectif</strong>. L'<strong><a href="https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/k/k26.html" rel="nofollow noopener" target="_blank">article
+        pas sur l'amplitude mais sur le <strong>travail effectif</strong>. L'<strong><a href="https://www.csl.lu/app/uploads/2020/02/la-duree-du-travail-du-salarie-francais.pdf" rel="nofollow noopener" target="_blank">article
         L.211-12 du Code du travail</a></strong> fixe la durée maximale à <strong>10 heures par
         jour</strong> et <strong>48 heures par semaine</strong>.
       </p>
       <p>
-        Une mise en place de 9h à 15h suivie d'un service de 19h à 23h fait dix heures de travail
-        effectif&nbsp;: vous êtes à la limite. Ajoutez une demi-heure de fermeture et vous la
-        dépassez, même si l'amplitude reste dans les clous. Le calculateur signale ce dépassement.
+        Un service de 8h à 14h suivi d'un autre de 15h à 20h ne fait que douze heures
+        d'amplitude, sous la borne des treize heures. Mais il représente <strong>onze heures de
+        travail effectif</strong>, une de trop. Le calculateur signale ce dépassement.
       </p>
       <p class="micro">
         La durée <em>légale</em>, elle, est de <strong>8 heures par jour et 40 heures par
@@ -435,8 +435,8 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         alerte dès que vous saisissez un troisième service.
       </p>
       <p class="micro">
-        C'est une protection réelle contre l'émiettement de la journée&nbsp;: sans elle, un employeur
-        pourrait étaler quatre heures de travail sur quatorze heures d'amplitude.
+        C'est une protection réelle contre l'émiettement de la journée&nbsp;: sans elle, quelques
+        heures de travail pourraient s'étaler du matin au soir.
       </p>
 
       <h2 id="pauses">Six heures d'affilée au maximum</h2>
@@ -482,8 +482,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
 
       <h2 id="sources">Sources</h2>
       <p class="micro sources">
-        Les règles citées sur cette page viennent des textes officiels suivants,
-        consultés le 26 septembre 2026&nbsp;: <a href="https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/b/b1.html" rel="nofollow noopener" target="_blank">ITM — durée du travail et repos</a> · <a href="https://legilux.public.lu/" rel="nofollow noopener" target="_blank">Legilux, journal officiel du Grand-Duché</a>.
+        Pour lire à la source les règles citées sur cette page&nbsp;: <a href="https://itm.public.lu/fr/questions-reponses/droit-travail/duree-travail/b/b1.html" rel="nofollow noopener" target="_blank">ITM — durée du travail et repos</a> · <a href="https://legilux.public.lu/" rel="nofollow noopener" target="_blank">Legilux, journal officiel du Grand-Duché</a>.
         La <a href="a-propos.html#calcul">méthode de calcul des dates</a> est décrite à part.
       </p>
   </article>

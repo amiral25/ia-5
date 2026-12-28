@@ -1,6 +1,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const DOCS = process.env.DOCS || require('path').join(__dirname, '..', 'docs');
+const B = process.env.BASE_URL || 'http://127.0.0.1:8099';
 let pass = 0, fail = 0; const bad = [];
 const check = (n, got, want) => {
   const ok = String(got) === String(want);
@@ -15,7 +16,7 @@ const check = (n, got, want) => {
     const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     p.on('console', m => { if (m.type() === 'error' && !/cloudflareinsights|net::|ERR_/.test(m.text())) errs.push(m.text()); });
-    await p.goto('file://' + DOCS + '/' + f);
+    await p.goto(B + '/' + f);
     const cls = await p.evaluate(() => new Promise(r => {
       let v = 0;
       new PerformanceObserver(l => l.getEntries().forEach(e => { if (!e.hadRecentInput) v += e.value; }))

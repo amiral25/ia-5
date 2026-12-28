@@ -42,7 +42,17 @@ def adresse(fichier):
     return BASE if fichier == 'index.html' else BASE + fichier
 
 
+def historique_complet():
+    """Faux dans un clone superficiel, où toutes les dates seraient fausses."""
+    r = subprocess.run(['git', 'rev-parse', '--is-shallow-repository'],
+                       cwd=RACINE, capture_output=True, text=True, check=False)
+    return r.stdout.strip() != 'true'
+
+
 def main():
+    if not historique_complet():
+        sys.exit('clone superficiel : les dates du sitemap seraient toutes identiques. '
+                 'Récupérez l\'historique complet (fetch-depth: 0).')
     pages = sorted(f for f in os.listdir(DOCS)
                    if f.endswith('.html') and f not in EXCLUES)
     if not pages:

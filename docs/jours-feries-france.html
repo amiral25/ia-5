@@ -71,7 +71,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         "name": "France",
         "identifier": "FR"
       },
-      "dateModified": "2026-09-26",
+      "dateModified": "2026-12-28",
       "publisher": { "@id": "https://calculatrice-duree.fr/#editeur" },
       "isPartOf": {
         "@type": "WebSite",
@@ -229,7 +229,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
   <section class="hero">
     <h1>Jours fériés en France&nbsp;: dates 2026, 2027 et 2028</h1>
     <p class="lead">Les onze fêtes légales, ce qui distingue un jour férié d'un jour chômé, les deux jours de plus en Alsace-Moselle, et un calculateur réglé sur le calendrier français.</p>
-    <p class="maj">Mis à jour le <time datetime="2026-09-26">26 septembre 2026</time> · Règles vérifiées le <time datetime="2026-09-26">26 septembre 2026</time> · <a href="a-propos.html#sources">Méthode et sources</a></p>
+    <p class="maj">Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time> · <a href="a-propos.html#sources">Méthode et sources</a></p>
   </section>
 
   <p class="prochain" id="prochain" data-pays="fr">
@@ -311,6 +311,9 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
             <div class="res-cell">
             <b>—</b>
             <span>Jours inclus *</span></div>
+            <div class="res-cell">
+            <b>—</b>
+            <span>Fériés déduits</span></div>
             <div class="res-cell">
             <b>—</b>
             <span>Heures</span></div>
@@ -566,7 +569,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
 
       <h2 id="dates">Les onze fêtes légales françaises</h2>
       <p>
-        La France compte <strong>onze jours fériés</strong>, énumérés par l'article <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2405" rel="nofollow noopener" target="_blank">L3133-1</a> du Code du
+        La France compte <strong>onze jours fériés</strong>, énumérés par l'article <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901/" rel="nofollow noopener" target="_blank">L3133-1</a> du Code du
         travail. Huit ont une date fixe, trois dépendent de Pâques et changent donc chaque année.
         S'y ajoutent deux jours propres à l'Alsace-Moselle, détaillés plus bas.
       </p>
@@ -768,7 +771,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
       </p>
 
 
-      <h2 id="ponts">Les ponts de 2026 à 2028</h2>
+      <h2 id="ponts">Les ponts de 2027 et 2028</h2>
       <p>
         Un pont se présente quand un jour férié tombe un <strong>mardi</strong> ou un
         <strong>jeudi</strong>&nbsp;: une seule journée de congé posée au bon endroit en libère quatre
@@ -777,12 +780,9 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
       </p>
       <div class="table-wrap tw-large" tabindex="0" role="region" aria-labelledby="cap-ponts">
         <table>
-          <caption id="cap-ponts">Les ponts possibles en France, 2026 à 2028</caption>
+          <caption id="cap-ponts">Les ponts possibles en France en 2027 et 2028</caption>
           <thead><tr><th scope="col">Année</th><th scope="col">Jour férié</th><th scope="col">Date</th><th scope="col">Congé à poser</th><th scope="col">Repos obtenu</th></tr></thead>
           <tbody>
-            <tr><td>2026</td><td>Jour de l'an</td><td>jeudi 1<sup>er</sup> janvier 2026</td><td>Poser le vendredi suivant</td><td><strong>4 jours</strong></td></tr>
-            <tr><td>2026</td><td>Ascension</td><td>jeudi 14 mai 2026</td><td>Poser le vendredi suivant</td><td><strong>4 jours</strong></td></tr>
-            <tr><td>2026</td><td>Fête nationale</td><td>mardi 14 juillet 2026</td><td>Poser le lundi précédent</td><td><strong>4 jours</strong></td></tr>
             <tr><td>2027</td><td>Ascension</td><td>jeudi 6 mai 2027</td><td>Poser le vendredi suivant</td><td><strong>4 jours</strong></td></tr>
             <tr><td>2027</td><td>Armistice 1918</td><td>jeudi 11 novembre 2027</td><td>Poser le vendredi suivant</td><td><strong>4 jours</strong></td></tr>
             <tr><td>2028</td><td>Ascension</td><td>jeudi 25 mai 2028</td><td>Poser le vendredi suivant</td><td><strong>4 jours</strong></td></tr>
@@ -791,10 +791,9 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         </table>
       </div>
       <p class="micro">
-        Soit <strong>3 ponts en 2026</strong>, <strong>2 en 2027</strong> et <strong>2 en 2028</strong>.
-        L'employeur n'est jamais obligé de les accorder&nbsp;: un pont se demande comme un congé
-        ordinaire, et peut être imposé collectivement par accord d'entreprise, à charge pour lui de
-        le déduire de vos congés payés.
+        Soit <strong>deux ponts par an</strong>. Sauf accord collectif ou usage contraire, l'employeur
+        n'est pas obligé de les accorder. S'il ferme l'entreprise ce jour-là, les heures perdues peuvent
+        être <strong>récupérées</strong> dans les douze mois, sans majoration&nbsp;: voir la <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2405" rel="nofollow noopener" target="_blank">fiche officielle sur les ponts</a>.
       </p>
 
       <h2 id="annees-precedentes">Les jours fériés en France de 2020 à 2025</h2>
@@ -985,8 +984,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
 
       <h2 id="sources">Sources</h2>
       <p class="micro sources">
-        Les règles citées sur cette page viennent des textes officiels suivants,
-        consultés le 26 septembre 2026&nbsp;: <a href="https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/" rel="nofollow noopener" target="_blank">Code du travail sur Légifrance</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2405" rel="nofollow noopener" target="_blank">Jours fériés et ponts — service-public.fr</a>.
+        Pour lire à la source les règles citées sur cette page&nbsp;: <a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/" rel="nofollow noopener" target="_blank">Code du travail sur Légifrance</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2405" rel="nofollow noopener" target="_blank">Jours fériés et ponts — service-public.fr</a>.
         La <a href="a-propos.html#calcul">méthode de calcul des dates</a> est décrite à part.
       </p>
   </article>
