@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos et méthode – Calculatrice de Durée</title>
+<meta name="description" content="Qui écrit ce site, comment les dates de jours fériés sont calculées, quelles sources sont utilisées et comment signaler une erreur.">
+<link rel="canonical" href="https://calculatrice-duree.fr/a-propos.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Calculatrice de Durée">
+<meta property="og:title" content="À propos et méthode – Calculatrice de Durée">
+<meta property="og:description" content="Qui écrit ce site, comment les dates de jours fériés sont calculées, quelles sources sont utilisées et comment signaler une erreur.">
+<meta property="og:url" content="https://calculatrice-duree.fr/a-propos.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://calculatrice-duree.fr/og-site.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="À propos et méthode – Calculatrice de Durée">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+
+<!-- ============================================================
+     GOOGLE ADSENSE (facultatif sur cette page) — décommentez et
+     remplacez ca-pub-XXXXXXXXXXXXXXXX par votre identifiant.
+     ============================================================
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<script>
+(function(){try{var t=localStorage.getItem('cd-theme');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);
+if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('data-ms','1');
+}catch(e){}})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.2 2"></path>
+        </svg>
+      </span>
+      <span class="brand-text">Calculatrice&nbsp;de&nbsp;Durée</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <details class="nav-groupe">
+        <summary><span class="nav-long">Calculs de durée</span><span class="nav-court">Durées</span></summary>
+        <div class="nav-pop">
+          <a href="/">Calculatrice de durée</a>
+          <a href="additionner-des-heures.html">Addition d'heures</a>
+          <a href="convertir-minutes-en-heures.html">Convertir minutes en heures</a>
+          <a href="multiplier-diviser-une-duree.html">Multiplier ou diviser</a>
+        </div>
+      </details>
+      <details class="nav-groupe">
+        <summary><span class="nav-long">Heures de travail</span><span class="nav-court">Travail</span></summary>
+        <div class="nav-pop">
+          <a href="calcul-heures-de-travail.html">Heures de travail</a>
+          <a href="combien-heures-entre-deux-horaires.html">Entre deux horaires</a>
+          <a href="calcul-heures-journee-coupee.html">Journée coupée · France</a>
+          <a href="journee-coupee-belgique.html">Journée coupée · Belgique</a>
+          <a href="journee-coupee-suisse.html">Horaire coupé · Suisse</a>
+          <a href="journee-coupee-luxembourg.html">Journée coupée · Luxembourg</a>
+          <a href="journee-coupee-quebec.html">Horaire brisé · Québec</a>
+        </div>
+      </details>
+      <details class="nav-groupe">
+        <summary><span class="nav-long">Dates et jours ouvrés</span><span class="nav-court">Dates</span></summary>
+        <div class="nav-pop">
+          <a href="duree-entre-deux-dates.html">Durée entre deux dates</a>
+          <a href="calcul-jours-ouvres.html">Jours ouvrés</a>
+        </div>
+      </details>
+      <details class="nav-groupe">
+        <summary><span class="nav-long">Jours fériés</span><span class="nav-court">Fériés</span></summary>
+        <div class="nav-pop">
+          <a href="jours-feries-france.html">France</a>
+          <a href="jours-feries-belgique.html">Belgique</a>
+          <a href="jours-feries-suisse.html">Suisse</a>
+          <a href="jours-feries-luxembourg.html">Luxembourg</a>
+          <a href="jours-feries-quebec.html">Québec</a>
+        </div>
+      </details>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Basculer le thème sombre">
+      <svg class="ico-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+      </svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.7 6.7 0 0 0 10.5 10.5Z"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="content" style="margin-top:32px">
+    <h1 style="font-size:1.8rem;margin-bottom:18px">À propos et méthode</h1>
+    <p>
+      Calculatrice de Durée est un site personnel, édité à titre non professionnel par un
+      particulier. Ce n'est ni un cabinet juridique, ni un logiciel de paie. Cette page explique d'où
+      viennent les résultats affichés, et comment signaler une erreur.
+    </p>
+
+    <h2 id="calcul">Comment les dates sont calculées</h2>
+    <p>
+      Les dates de jours fériés ne sont pas recopiées d'un calendrier&nbsp;: elles sont recalculées
+      pour chaque année, ce qui permet au calculateur de fonctionner aussi pour les années qui ne
+      figurent dans aucun tableau.
+    </p>
+    <ul class="uses">
+      <li><strong>Les fêtes fixes</strong> (1<sup>er</sup> janvier, 1<sup>er</sup> mai, Noël…) sont
+      définies par leur jour et leur mois, avec l'année à partir de laquelle elles existent&nbsp;: la
+      Journée de l'Europe, par exemple, n'est fériée au Luxembourg que depuis 2019.</li>
+      <li><strong>Les fêtes mobiles</strong> découlent de Pâques, obtenue par l'algorithme de
+      Meeus, Jones et Butcher&nbsp;: le Vendredi saint tombe deux jours avant, l'Ascension
+      39&nbsp;jours après, le lundi de Pentecôte 50&nbsp;jours après.</li>
+      <li><strong>Les fêtes définies par un rang</strong> — l'Action de grâce, deuxième lundi
+      d'octobre, ou la Journée nationale des patriotes, lundi précédant le 25&nbsp;mai — sont
+      retrouvées en comptant les jours de semaine.</li>
+      <li>Tous les calculs se font en <strong>temps universel</strong>, pour qu'un changement
+      d'heure ne décale jamais un résultat d'un jour.</li>
+    </ul>
+    <p>
+      Les tableaux publiés sur les pages et le calculateur sont comparés par un test automatique à
+      chaque modification du site.
+    </p>
+
+    <h2 id="sources">D'où viennent les règles de droit</h2>
+    <p>
+      Les pages qui parlent de droit du travail nomment l'article concerné et donnent, en bas de
+      page, les liens pour le lire à la source. <strong>C'est toujours ce texte qui fait foi</strong>,
+      pas le résumé qui en est fait ici&nbsp;: une loi change, et une convention collective peut
+      prévoir autre chose.
+    </p>
+    <ul class="uses">
+      <li><strong>France</strong>&nbsp;: <a href="https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/" rel="nofollow noopener" target="_blank">le Code du travail sur Légifrance</a> et <a href="https://www.service-public.gouv.fr/" rel="nofollow noopener" target="_blank">service-public.gouv.fr</a>.</li>
+      <li><strong>Belgique</strong>&nbsp;: <a href="https://emploi.belgique.be/fr" rel="nofollow noopener" target="_blank">SPF Emploi, Travail et Concertation sociale</a>.</li>
+      <li><strong>Suisse</strong>&nbsp;: <a href="https://www.fedlex.admin.ch/" rel="nofollow noopener" target="_blank">Fedlex</a> et <a href="https://l-gav.ch/fr/" rel="nofollow noopener" target="_blank">la CCNT de l'hôtellerie-restauration</a>.</li>
+      <li><strong>Luxembourg</strong>&nbsp;: <a href="https://legilux.public.lu/" rel="nofollow noopener" target="_blank">Legilux</a> et <a href="https://itm.public.lu/fr.html" rel="nofollow noopener" target="_blank">l'Inspection du travail et des mines</a>.</li>
+      <li><strong>Québec</strong>&nbsp;: <a href="https://www.legisquebec.gouv.qc.ca/fr/document/lc/n-1.1" rel="nofollow noopener" target="_blank">LégisQuébec</a> et <a href="https://www.cnesst.gouv.qc.ca/fr" rel="nofollow noopener" target="_blank">la CNESST</a>.</li>
+    </ul>
+
+    <h2 id="limites">Ce que le site ne fait pas</h2>
+    <ul class="uses">
+      <li>Il ne remplace ni un décompte officiel d'heures, ni un bulletin de paie, ni un avis
+      juridique&nbsp;: les résultats sont donnés à titre indicatif.</li>
+      <li>Il ne demande aucun compte et ne synchronise rien&nbsp;: ce que vous saisissez reste dans
+      votre navigateur. Le détail est dans les <a href="mentions-legales.html">mentions légales</a>.</li>
+    </ul>
+
+    <h2 id="corriger">Signaler une erreur</h2>
+    <p>
+      Une date fausse, un article mal cité, un calcul qui ne tombe pas juste&nbsp;? Écrivez à
+      <strong>contact.calculatrice@gmail.com</strong> en indiquant la page concernée. Les corrections
+      sont consignées dans les <a href="nouveautes.html">nouveautés</a>.
+    </p>
+
+    <p style="margin-top:28px"><a href="/">← Retour à la calculatrice</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="plan" aria-label="Plan du site">
+      <div>
+        <h2 class="plan-titre">Calculs de durée</h2>
+        <ul>
+          <li><a href="/">Calculatrice de durée</a></li>
+          <li><a href="additionner-des-heures.html">Addition d'heures</a></li>
+          <li><a href="convertir-minutes-en-heures.html">Convertir minutes en heures</a></li>
+          <li><a href="multiplier-diviser-une-duree.html">Multiplier ou diviser une durée</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="plan-titre">Heures de travail</h2>
+        <ul>
+          <li><a href="calcul-heures-de-travail.html">Calcul des heures de travail</a></li>
+          <li><a href="combien-heures-entre-deux-horaires.html">Combien d'heures entre 2 horaires</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="plan-titre">Journée coupée</h2>
+        <ul>
+          <li><a href="calcul-heures-journee-coupee.html">France</a></li>
+          <li><a href="journee-coupee-belgique.html">Belgique</a></li>
+          <li><a href="journee-coupee-suisse.html">Suisse</a></li>
+          <li><a href="journee-coupee-luxembourg.html">Luxembourg</a></li>
+          <li><a href="journee-coupee-quebec.html">Québec</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="plan-titre">Dates et jours ouvrés</h2>
+        <ul>
+          <li><a href="duree-entre-deux-dates.html">Durée entre deux dates</a></li>
+          <li><a href="calcul-jours-ouvres.html">Calcul des jours ouvrés</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="plan-titre">Jours fériés</h2>
+        <ul>
+          <li><a href="jours-feries-france.html">France</a></li>
+          <li><a href="jours-feries-belgique.html">Belgique</a></li>
+          <li><a href="jours-feries-suisse.html">Suisse</a></li>
+          <li><a href="jours-feries-luxembourg.html">Luxembourg</a></li>
+          <li><a href="jours-feries-quebec.html">Québec</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="plan-titre">Le site</h2>
+        <ul>
+          <li><span aria-current="page">À propos et méthode</span></li>
+          <li><a href="nouveautes.html">Nouveautés</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="micro">© <span id="year">2026</span> Calculatrice de Durée</p>
+  </div>
+</footer>
+<!-- Le script partagé tolère l'absence de calculateur : sur ces pages il ne
+     sert qu'au bouton de thème, aux menus et à l'année du pied de page. -->
+<script src="script.js" defer></script>
+
+<!-- Mesure d'audience Cloudflare Web Analytics : sans cookie, sans suivi individuel,
+     donc aucun bandeau de consentement n'est requis. Chargé en module = non bloquant. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "358b8858ea3e40f7b12a4fe1064cb56b"}'></script>
+</body>
+</html>

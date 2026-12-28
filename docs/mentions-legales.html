@@ -4,9 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mentions légales et confidentialité – Calculatrice de Durée</title>
-<meta name="description" content="Mentions légales, politique de confidentialité et informations sur les cookies publicitaires du site Calculatrice de Durée.">
+<meta name="description" content="Mentions légales et politique de confidentialité de Calculatrice de Durée : aucun cookie, aucune publicité, aucun calcul transmis à un serveur.">
 <link rel="canonical" href="https://calculatrice-duree.fr/mentions-legales.html">
 <meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Calculatrice de Durée">
+<meta property="og:title" content="Mentions légales et confidentialité – Calculatrice de Durée">
+<meta property="og:description" content="Mentions légales et politique de confidentialité de Calculatrice de Durée : aucun cookie, aucune publicité, aucun calcul transmis à un serveur.">
+<meta property="og:url" content="https://calculatrice-duree.fr/mentions-legales.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://calculatrice-duree.fr/og-site.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Mentions légales et confidentialité – Calculatrice de Durée">
+
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 
@@ -39,7 +52,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
     </a>
     <nav class="site-nav" aria-label="Navigation principale">
       <details class="nav-groupe">
-        <summary>Calculs de durée</summary>
+        <summary><span class="nav-long">Calculs de durée</span><span class="nav-court">Durées</span></summary>
         <div class="nav-pop">
           <a href="/">Calculatrice de durée</a>
           <a href="additionner-des-heures.html">Addition d'heures</a>
@@ -48,7 +61,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         </div>
       </details>
       <details class="nav-groupe">
-        <summary>Heures de travail</summary>
+        <summary><span class="nav-long">Heures de travail</span><span class="nav-court">Travail</span></summary>
         <div class="nav-pop">
           <a href="calcul-heures-de-travail.html">Heures de travail</a>
           <a href="combien-heures-entre-deux-horaires.html">Entre deux horaires</a>
@@ -60,14 +73,14 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         </div>
       </details>
       <details class="nav-groupe">
-        <summary>Dates et jours ouvrés</summary>
+        <summary><span class="nav-long">Dates et jours ouvrés</span><span class="nav-court">Dates</span></summary>
         <div class="nav-pop">
           <a href="duree-entre-deux-dates.html">Durée entre deux dates</a>
           <a href="calcul-jours-ouvres.html">Jours ouvrés</a>
         </div>
       </details>
       <details class="nav-groupe">
-        <summary>Jours fériés</summary>
+        <summary><span class="nav-long">Jours fériés</span><span class="nav-court">Fériés</span></summary>
         <div class="nav-pop">
           <a href="jours-feries-france.html">France</a>
           <a href="jours-feries-belgique.html">Belgique</a>
@@ -77,6 +90,14 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
         </div>
       </details>
     </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Basculer le thème sombre">
+      <svg class="ico-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+      </svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.7 6.7 0 0 0 10.5 10.5Z"></path>
+      </svg>
+    </button>
   </div>
 </header>
 
@@ -136,7 +157,8 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
     <h2>Hébergement</h2>
     <p>
       Le site est hébergé par <strong>GitHub,&nbsp;Inc.</strong>, 88 Colin P. Kelly Jr. Street,
-      San Francisco, CA 94107, États-Unis (service GitHub&nbsp;Pages).
+      San Francisco, CA 94107, États-Unis (service GitHub&nbsp;Pages),
+      téléphone&nbsp;: +1&nbsp;877&nbsp;448&nbsp;4820.
     </p>
     <!-- Si vous changez d'hébergeur, remplacez le paragraphe ci-dessus :
          • Netlify   : Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.
@@ -157,10 +179,18 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
       jamais transmises à un serveur.
     </p>
     <p>
-      L'historique des cinq derniers calculs et votre choix de thème (clair/sombre) sont enregistrés dans le
-      <em>stockage local</em> de votre navigateur (<code>localStorage</code>), uniquement sur votre appareil. Vous
-      pouvez les supprimer à tout moment via le bouton «&nbsp;Vider&nbsp;» de l'historique ou en effaçant les données
-      de navigation.
+      Quelques préférences sont enregistrées dans le <em>stockage local</em> de votre navigateur
+      (<code>localStorage</code>), uniquement sur votre appareil. Elles ne sont jamais transmises&nbsp;:
+    </p>
+    <ul class="uses">
+      <li><code>cd-hist</code>&nbsp;— l'historique de vos <strong>50 derniers calculs</strong>&nbsp;;</li>
+      <li><code>cd-theme</code>&nbsp;— votre choix de thème, clair ou sombre&nbsp;;</li>
+      <li><code>cd-pays</code>&nbsp;— le pays retenu pour les jours fériés&nbsp;;</li>
+      <li><code>cd-ms</code>&nbsp;— l'affichage ou non des millisecondes.</li>
+    </ul>
+    <p>
+      Vous pouvez tout supprimer à l'instant&nbsp;: le bouton «&nbsp;Vider&nbsp;» de l'historique
+      efface les calculs, et l'effacement des données de navigation retire le reste.
     </p>
 
     <h2>Mesure d'audience</h2>
@@ -171,18 +201,24 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
       (nombre de pages vues, pays, type d'appareil, site d'origine). Aucun profil publicitaire n'est
       constitué&nbsp;; c'est pourquoi cette mesure ne nécessite pas de bandeau de consentement.
     </p>
+    <p>
+      Cloudflare,&nbsp;Inc. est une société établie aux États-Unis&nbsp;: les données techniques de la
+      mesure d'audience y sont traitées. Le transfert s'appuie sur les clauses contractuelles types de
+      la Commission européenne et sur la certification de Cloudflare au
+      <em>Data&nbsp;Privacy&nbsp;Framework</em>. Aucune donnée saisie dans la calculatrice n'est
+      concernée&nbsp;: elle ne quitte jamais votre navigateur.
+    </p>
 
     <h2>Cookies et publicité</h2>
     <p>
-      Ce site affiche des annonces fournies par <strong>Google AdSense</strong>. Google et ses partenaires peuvent
-      déposer des cookies afin de diffuser des annonces et, si vous y consentez, de les personnaliser. Un bandeau de
-      consentement vous permet d'accepter ou de refuser ces cookies publicitaires&nbsp;; votre choix peut être modifié
-      à tout moment via le lien de gestion du consentement affiché en bas de page.
+      <strong>Ce site ne dépose aucun cookie et n'affiche aucune publicité à ce jour.</strong> Il n'y a
+      donc ni bandeau de consentement, ni traceur publicitaire, ni profil constitué sur vous.
     </p>
     <p>
-      Pour en savoir plus sur l'utilisation des données par Google&nbsp;:
-      <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener" target="_blank">
-        Comment Google utilise les données de ses partenaires</a>.
+      Des emplacements publicitaires sont réservés dans la mise en page, mais ils sont vides&nbsp;: leur
+      seule fonction actuelle est d'éviter que la page ne se décale le jour où des annonces seraient
+      activées. Si de la publicité devait un jour être diffusée, cette page serait mise à jour
+      <strong>avant</strong> la mise en ligne, et un bandeau de consentement conforme serait installé.
     </p>
 
     <h2>Limitation de responsabilité</h2>
@@ -245,6 +281,7 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
       <div>
         <h2 class="plan-titre">Le site</h2>
         <ul>
+          <li><a href="a-propos.html">À propos et méthode</a></li>
           <li><a href="nouveautes.html">Nouveautés</a></li>
           <li><span aria-current="page">Mentions légales</span></li>
         </ul>
@@ -253,7 +290,9 @@ if(localStorage.getItem('cd-ms')==='1')document.documentElement.setAttribute('da
     <p class="micro">© <span id="year">2026</span> Calculatrice de Durée</p>
   </div>
 </footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<!-- Le script partagé tolère l'absence de calculateur : sur ces pages il ne
+     sert qu'au bouton de thème, aux menus et à l'année du pied de page. -->
+<script src="script.js" defer></script>
 
 <!-- Mesure d'audience Cloudflare Web Analytics : sans cookie, sans suivi individuel,
      donc aucun bandeau de consentement n'est requis. Chargé en module = non bloquant. -->
