@@ -98,6 +98,17 @@ const NOMBRES = { aucun: 0, un: 1, deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6
       ck(`jours ouvrés ${y} : ${weekEnd(+y, 'france')} fériés le week-end`, NOMBRES[n] === weekEnd(+y, 'france'), `le texte dit « ${n} »`);
       ck(`jours ouvrés ${y} : ${ouvres(+y, 'france')} jours`, +o === ouvres(+y, 'france'), `le texte dit ${o}`);
     }
+    // Le tableau par pays : une colonne par année, chacune recalculée.
+    const h = html['calcul-jours-ouvres.html'];
+    const bloc = (h.match(/<table>(?:(?!<\/table>)[\s\S])*?selon le pays[\s\S]*?<\/table>/) || [''])[0];
+    const annees = [...bloc.matchAll(/<th scope="col">(20\d\d)<\/th>/g)].map((m) => +m[1]);
+    ck('tableau par pays : deux années', annees.length === 2, annees.join(' '));
+    for (const [nom, pays] of [['France', 'france'], ['Belgique', 'belgique'], ['Suisse', 'suisse'], ['Luxembourg', 'luxembourg'], ['Québec', 'quebec']]) {
+      const l = texte((bloc.match(new RegExp(`<tr><td><strong>${nom}[\\s\\S]*?</tr>`)) || [''])[0]);
+      const n = [...l.matchAll(/\d+/g)].map((m) => +m[0]);
+      const att = [feries(annees[0], pays).size, ...annees.map((y) => ouvres(y, pays))];
+      ck(`tableau par pays : ${nom}`, n.join() === att.join(), `${n} au lieu de ${att}`);
+    }
   }
 
   const b = await chromium.launch({ ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}) });
