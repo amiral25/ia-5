@@ -1,4 +1,4 @@
-/* Bloc « années précédentes » 2020-2025, bloc Pâques 2027-2028, et la règle
+/* Bloc « années précédentes » 2020-2026, bloc Pâques 2027-2028, et la règle
    d'entrée en vigueur du moteur.
 
    Deux vérifications indépendantes :
@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
 const { mesurerCLS, TOLERANCE } = require('./cls-util');
 
 const B = process.env.BASE_URL || (process.env.BASE_URL || 'http://127.0.0.1:8099');
-const AN_MIN = 2020, AN_MAX = 2025;
+const AN_MIN = 2020, AN_MAX = 2026;
 const PAGES = [
   ['jours-feries-france.html', 'fr', 'France', 11],
   ['jours-feries-belgique.html', 'be', 'Belgique', 10],
@@ -116,11 +116,11 @@ const norm = s => s.replace(/\s+/g, ' ').replace(/ | /g, ' ').trim();
         }),
       })));
 
-    ck(`6 années dépliables (2020-2025)`, blocs.length === 6, blocs.length);
+    ck(`${AN_MAX - AN_MIN + 1} années dépliables (${AN_MIN}-${AN_MAX})`, blocs.length === AN_MAX - AN_MIN + 1, blocs.length);
 
     let ecarts = [];
     for (let k = 0; k < blocs.length; k++) {
-      const y = AN_MAX - k;                   // ordre décroissant : 2025 → 2020
+      const y = AN_MAX - k;                   // ordre décroissant : 2026 → 2020
       const ref = feries(y, code);
       const bl = blocs[k];
       if (!new RegExp('\\b' + y + '\\b').test(bl.resume)) {

@@ -41,7 +41,10 @@ function parseDateFR(txt) {
     await p.goto(B + '/' + fichier);
 
     const blocs = await p.$$('.dl-feries');
-    ck(pays + ' : 3 blocs de téléchargement', blocs.length === 3, blocs.length);
+    // L'année qui s'ouvre d'abord, la suivante ensuite ; les années closes sont
+    // dans l'historique, sans téléchargement.
+    const annees = await p.$$eval('.dl-feries', (l) => l.map((x) => x.dataset.annee).join(' '));
+    ck(pays + ' : deux années à emporter, 2027 puis 2028', annees === '2027 2028', annees);
 
     for (const bloc of blocs) {
       const annee = await bloc.getAttribute('data-annee');
